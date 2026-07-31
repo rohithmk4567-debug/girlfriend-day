@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Love ❤️</title>
+
+<style>
+
+body {
+  
+  background: linear-gradient(#f7e7ce, #ffe4ec);
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 20px;
+  color: #4a2c2a;
+}
+
+h1 {
+  color: #c2185b;
+  font-size: 38px;
+}
+
+h2 {
+  color: #ad1457;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.message {
+  background: rgba(255,255,255,0.6);
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.gallery img {
+  width: 90%;
+  max-width: 350px;
+  margin: 15px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heart {
+  font-size: 40px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  50% {
+    transform: scale(1.2);
+  }
+}
+.hearts {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 30px;
+  animation: floatHearts 6s infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatHearts {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100vh);
+  }
+}
+#welcome {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#ffe4ec, #f7e7ce);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #d14d72;
+  color: white;
+  font-size: 18px;
+}
+</style>
+
+</head>
+
+
+<body>
+  <div id="welcome">
+
+<h1>Hey My Love ❤️</h1>
+
+<p>I made something special for you ✨</p>
+
+<button onclick="openGift()">Open Your Surprise 💝</button>
+
+</div>
+  <audio controls>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="heart">❤️</div>
+
+<h1>Happy Girlfriend's Day</h1>
+
+<div class="message">
+
+
+<p id="typing"></p>
+
+
+<p>
+I made this little surprise for you because you are very special to me.
+Thank you for all the smiles, memories and happiness you bring into my life.
+</p>
+
+<p>
+I love you so much ❤️
+</p>
+
+</div>
+<h2>💌 A Message For You</h2>
+
+<div class="message">
+
+<p>
+My love ❤️
+</p>
+
+<p>
+I just want you to know how special you are to me.
+Every conversation, every smile, and every moment with you means a lot.
+</p>
+
+<p>
+Thank you for being a beautiful part of my life.
+I hope this little surprise reminds you how much I care about you ❤️
+</p>
+
+<p>
+Always keep smiling 😊
+</p>
+
+</div>
+<h2>Our Journey 💕</h2>
+
+<div class="message">
+<p>✨ The day we started talking</p>
+<p>☕ Our first memories together</p>
+<p>❤️ The moments that made me smile</p>
+<p>🌹 Every little thing that makes you special</p>
+</div>
+
+<h2>Our Memories 📸</h2>
+
+<div class="gallery">
+
+<img src="images/img1.jpg">
+<img src="images/img2.jpg">
+<img src="images/img3.jpg">
+<img src="images/img4.jpg">
+<img src="images/img5.jpg">
+<img src="images/img6.jpg">
+<img src="images/img7.jpg">
+<img src="images/img8.jpg">
+<img src="images/img9.jpg">
+<img src="images/img10.jpg">
+<img src="images/img11.jpg">
+<img src="images/img12.jpg">
+<img src="images/img13.jpg">
+
+</div>
+
+<div class="message">
+
+<h2>💖 One Last Thing</h2>
+
+<p>
+No matter what happens, I want you to know that you are very special to me.
+</p>
+
+<p>
+Thank you for being a beautiful memory in my life ❤️
+</p>
+
+<p>
+Forever grateful for you ✨
+</p>
+
+</div>
+<div class="hearts">
+  ❤️ 💕 ❤️ 💖 ❤️ 💕
+</div>
+<script>
+function openGift() {
+  document.getElementById("welcome").style.display="none";
+}
+</script>
+<script>
+
+let text = "To my favourite person ❤️ I made this little surprise for you because you are very special to me. Thank you for all the smiles, memories and happiness you bring into my life ❤️";
+
+let i = 0;
+
+function typeEffect(){
+  if(i < text.length){
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeEffect, 50);
+  }
+}
+
+typeEffect();
+
+</script>
+<div class="message">
+
+<h2>❤️ Forever</h2>
+
+<p>
+This is just a small surprise, but my feelings for you are much bigger.
+</p>
+
+<p>
+Thank you for being you. ❤️
+</p>
+
+<h1>I Love You ❤️</h1>
+
+</div>
+</body>
+</html>
